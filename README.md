@@ -25,7 +25,7 @@ Push this repository to GitHub. Open **Actions**, run **Build Android APK**, the
 - This project does not automate gameplay, create guest game accounts, manipulate match traffic, or bypass game protections.
 Attribution
 
-[![Developer](https://img.shields.io/badge/Developer-%40ags__atif-00e5ff?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ags_atif)
+[![Developer](https://img.shields.io/badge/Developer-%40ags__atif-00e5ff?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/autonitin)
 [![Community](https://img.shields.io/badge/Community-AGS%20COMMUNITY-10b981?style=for-the-badge)](https://github.com)
 
 <br />
