@@ -23,3 +23,13 @@ Push this repository to GitHub. Open **Actions**, run **Build Android APK**, the
 - Tasks are stored in the browser's local storage on the device.
 - No login credentials, game tokens, OTPs or payment details are requested or transmitted.
 - This project does not automate gameplay, create guest game accounts, manipulate match traffic, or bypass game protections.
+Attribution
+
+[![Developer](https://img.shields.io/badge/Developer-%40ags__atif-00e5ff?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ags_atif)
+[![Community](https://img.shields.io/badge/Community-AGS%20COMMUNITY-10b981?style=for-the-badge)](https://github.com)
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0284c7,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
